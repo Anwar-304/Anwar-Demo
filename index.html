@@ -3,22 +3,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Simple Pong — Anwar Demo</title>
+  <title>Bright Pong — Neon Green Ball</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div id="ui">
+  <div id="hud">
     <div id="scoreboard">
       <div id="playerScore">0</div>
-      <div id="separator">•</div>
+      <div id="sep">:</div>
       <div id="computerScore">0</div>
     </div>
-    <div id="instructions">
-      Left paddle: Move mouse or use ↑ / ↓. Press Space to pause/resume. First to 10 wins.
-    </div>
+    <div id="hint">Move mouse over canvas or use ↑ / ↓. Space to pause. First to 10 wins.</div>
   </div>
 
-  <canvas id="pong" width="900" height="500" aria-label="Pong game"></canvas>
+  <canvas id="game" width="960" height="560" aria-label="Pong game"></canvas>
 
   <script src="script.js"></script>
 </body>
