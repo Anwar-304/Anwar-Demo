@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Pong — Anwar Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="ui">
+    <div id="scoreboard">
+      <div id="playerScore">0</div>
+      <div id="separator">•</div>
+      <div id="computerScore">0</div>
+    </div>
+    <div id="instructions">
+      Left paddle: Move mouse or use ↑ / ↓. Press Space to pause/resume. First to 10 wins.
+    </div>
+  </div>
+
+  <canvas id="pong" width="900" height="500" aria-label="Pong game"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
